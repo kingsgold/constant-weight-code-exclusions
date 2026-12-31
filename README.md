@@ -1,27 +1,36 @@
-# Unconditional Constant-Weight (52,28) Two-Class Elimination and (53,32) Involution Reduction
+# Structural Reductions and Audited Witness Censuses for Constant-Weight and Quaternary Linear Codes
 
-**Author:** Zining Li (`Independent Researcher`, GitHub: `@kingsgold`)  
-**Target Repository:** <https://github.com/kingsgold/constant-weight-code-exclusions>  
-**Release:** `v1.0.0` (`2026-12-31`)  
-**License:** MIT (code) / CC-BY-4.0 (documentation and certificates)  
+Author: Zining Li (Independent Researcher)
+Version: 1.0.0
+License: MIT (code) / CC-BY-4.0 (documentation and data)
 
-## Summary of Verified Results
+This package collects audited structural reductions, dual-engine witness verifiers, and pure-`Init` Lean 4.36.0 arithmetic/bitplane certificates covering two coding-theory tracks:
 
-Audited constant-weight code structural eliminations (`r04_codex`):
-- **Length 52, 28 words**: unconditionally eliminates classes `52-26-0` and `52-36-1` (reducing 8 candidate classes to 6) via two independent algorithms checking 7,125 candidates with 0 survivors.
-- **Length 53, 32 words**: eliminates involutions with 8 fixed points (reducing fixed-point counts from `{2,4,6,8}` to `{2,4,6}`); M1 and M3 allow no involution.
+1. Binary constant-weight codes $A(52,14,8)$ (target 28 words) and $A(53,14,8)$ (target 32 words), including defect-skeleton classifications, single-six elimination for length 52, and order-2 involution fixed-word restrictions for length 53.
+2. Quaternary 5-dimensional linear codes around $[61,5,44]_4$, including the projective reduction $4 \le f \le 12$ with 9 candidate weight spectra, the 58-column shared-subcode obstruction against the $[65,8,44]_4$ cyclic mother code, and dual-verified censuses of fixed witnesses including a length-61 projective matrix of minimum distance 43.
 
-## Honest Scope & Open Boundaries
+## Honest Scope and Non-Claims
 
-No new code and no global impossibility proof is claimed; involution-free branches and remaining classes stay open.
+- No new coding-theory records are claimed.
+- `[61,5,44]_4` is neither found nor proved nonexistent. `data/q4/projective61.txt` has minimum distance 43; it is not an upper bound on all length-61 quaternary codes.
+- No exhaustive search is claimed for general constant-weight codes $A(52,14,8) = 28$ or $A(53,14,8) = 32$. Defect skeletons and involution fixed-word restrictions are necessary conditions only.
+- All 7 Lean 4.36.0 modules check fixed bitplane weight censuses and arithmetic consequences of stated counting and incidence hypotheses. They are not end-to-end formalizations from codes to incidence structures or projective geometry.
 
-## Hygiene & Cold-Audit Record
+## Layout
 
-- Packaged clean source/certificate files: `24` (109,084 bytes uncompressed; `1` `.lean` files scanned).
-- Privacy/internal-path hits: `0` | Compiled binary hits: `0` | Forbidden Lean token hits (`sorry`/`admit`/`native_decide`/`axiom`): `0`.
-- Local standalone check on staged bundle: `SYNTAX_AND_JSON_PASS` (`py_checked=3 err=0, json_checked=1 err=0; upstream cold audit receipts all_passed=True.`).
-- Lean 4.36.0 / 4.37.1 proofs were previously cold-checked with `lean --trust=0` / `leanchecker -v` in isolated single-core verification runs.
+- `lean/`: 7 pure-`Init` Lean 4.36.0 files (`Trade.lean`, `Trade/Gate.lean`, `Orbit.lean`, `Profiles.lean`, `Cuts.lean`, `Section.lean`, `Dual.lean`), totaling 103 explicit theorems with zero `set_option` directives, zero `sorry`, and zero `native_decide`.
+- `checks/`: 2 standalone C++20 enumerators (`six.cpp`, `involution.cpp`).
+- `data/cw/`: baseline binary constant-weight codes (`a51_26.txt`, `seed52_27.txt`, `seed53_31.txt`) and canonical skeleton inputs (`frames_inputs.txt`).
+- `data/q4/`: fixed quaternary generator matrices (`mother65.txt`, `code62.txt`, `code61.txt`, `projective61.txt`, `alternative61.txt`, `witness46.txt`, `witness44.txt`) and audited triple-point histogram (`triple_lift_histogram.txt`).
+- `verify_all.py` and `reproduce_all.sh`: single-command cold verification suite (8 fail-closed gates, 32 built-in negative controls).
+- `lakefile.toml`, `lean-toolchain`: pinned Lean 4.36.0 build manifest.
 
 ## Reproduction
 
-Inspect the per-round subdirectories included here and run their included verification scripts (Python 3 / C++17 / Lean 4.36.0+ as applicable). No proprietary datasets, internal paths, pre-built binaries, or external API keys are required.
+Requirements: Python 3.12+ (stdlib only), `g++` (C++20), and Lean 4.36.0 (`leanprover/lean4:v4.36.0`).
+
+```bash
+python3 -IB verify_all.py
+```
+
+The verifier checks hygiene and Lean bitplane parity, validates all constant-weight baselines and 16 canonical skeletons, compiles and cross-checks `six.cpp` and `involution.cpp` against Python, regenerates and dual-checks `[65,8,44]_4` and all 6 quaternary 5D witnesses, checks projective incidence identities and the 9 candidate spectra, cold-compiles and replays all 7 Lean 4.36.0 modules through `lake env leanchecker -v`, and verifies all 32 destructive negative controls.

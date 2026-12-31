@@ -1,0 +1,311 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Zining Li},pdftitle={Structural Reductions and Audited Witness Censuses for Binary Constant-Weight Codes A(52,14,8), A(53,14,8) and Quaternary Linear Codes [61,5,44]\textunderscore 4}}
+\setlength{\emergencystretch}{3em}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Structural Reductions and Audited Witness Censuses for Binary Constant-Weight Codes $A(52,14,8)$, $A(53,14,8)$ and Quaternary Linear Codes $[61,5,44]_4$}
+\author{Zining Li\\Independent Researcher}
+\date{December 31, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We document audited structural reductions, dual-engine witness censuses, and pure-\texttt{Init} Lean 4.36.0 arithmetic checks (7 files, 103 explicit theorems, zero \texttt{set\_option}, zero \texttt{sorry}, zero \texttt{native\_decide}) for two open coding-theory parameter regions. First, for binary constant-weight codes of weight 8 and minimum distance 14, we classify defect skeletons for 28 words of length 52 (8 classes reduced to 6 after eliminating both single-six configurations via disjoint four-column incidence bounds) and 32 words of length 53 (8 classes, with order-2 involution fixed-word counts restricted from $\{2,4,6,8\}$ to $\{2,4,6\}$ and skeletons M1 and M3 ruled out for involutions). Second, for quaternary 5-dimensional linear codes near $[61,5,44]_4$, we record the projective reduction proving that any hypothetical code has $4 \le f \le 12$ five-point hyperplane sections and falls into 9 candidate weight spectra, an obstruction proving that every 5-dimensional subcode of the $[65,8,44]_4$ cyclic mother code shares at most 58 columns with any $[61,5,44]_4$ code, and dual-verified censuses of six fixed 5-dimensional witnesses including a length-61 projective matrix of minimum distance 43. We claim no new coding-theory records. The code $[61,5,44]_4$ is neither constructed nor proved nonexistent. No exhaustive search excludes general $(52,14,8)$ or $(53,14,8)$ constant-weight codes. All 7 Lean modules verify fixed bitplane weight censuses and arithmetic consequences of stated counting hypotheses rather than end-to-end incidence geometry.
+\end{abstract}
+
+\section{Introduction and Scope}
+
+Tables of optimal binary constant-weight codes \cite{brouwer1990,smith2006,brouwertable} and linear codes over finite fields \cite{huffman2003,grassl,maruta} maintain tight gaps at specific small parameters. On the binary constant-weight side, where $A(n,d,w)$ denotes the maximum size of a binary code of length $n$, constant Hamming weight $w$, and minimum distance at least $d$ \cite{johnson1962}, the cells $A(52,14,8)$ and $A(53,14,8)$ carry known lower bounds 27 and 31 (with targets 28 and 32). Recent work on packing designs and heuristic search \cite{burgess2024,rosin2026,echols2026} motivates checking exact structural constraints before committing search effort. On the quaternary linear side, Griesmer-type arguments \cite{griesmer1960}, projective multisets \cite{dodunekov1998}, divisibility theorems \cite{ward1998}, cap bounds in $\mathrm{PG}(4,4)$ \cite{edel1999}, and dimension-five classifications \cite{landjev1999} leave $[61,5,44]_4$ open between known minimum distance 43 and upper bound 44 \cite{grassl,maruta}.
+
+This report records verified necessary conditions, fixed witness censuses, and negative-control checks across both tracks. It makes four explicit non-claims:
+\begin{enumerate}
+  \item We claim no new lower bound, upper bound, or table record in either track.
+  \item The quaternary code $[61,5,44]_4$ is neither found nor proved nonexistent. Our witness \texttt{projective61.txt} has minimum distance 43 and supplies no upper bound on general length-61 codes.
+  \item Defect skeletons and involution restrictions for $A(52,14,8)=28$ and $A(53,14,8)=32$ are necessary conditions only. We ran no exhaustive search over general constant-weight designs, so neither target is excluded.
+  \item Our 7 pure-\texttt{Init} Lean 4.36.0 \cite{demoura2021} modules check fixed bitplane weight censuses and arithmetic deductions from explicit counting hypotheses. They do not formalize the derivations from codes to incidence structures or projective geometry.
+\end{enumerate}
+
+\section{Binary Constant-Weight Code Reductions}
+
+Identify codewords with $M$ points and coordinates with $n$ columns (blocks). Each point lies in 8 columns, and any two points meet in at most one column because $d \ge 14$ forces support intersection at most 1. Let $L$ count uncovered unordered point pairs (called \emph{holes} or \emph{missing edges}), and let $h_s$ count columns of height $s$. Double counting incidences and covered pairs gives
+\begin{equation}\label{eq:cw-budget}
+  L + \sum_s h_s \frac{(s-4)(s-5)}{2} = \binom{M}{2} - 32M + 10n.
+\end{equation}
+For both $(n,M)=(52,28)$ and $(n,M)=(53,32)$, the right-hand side equals $2$. Every term on the left is nonnegative, so $s \in \{3,4,5,6\}$ and $h_3 + h_6 + L = 2$. At any point $p$, write $r_i(p)$ for the number of height-$i$ columns containing $p$ and $\ell(p)$ for its missing-edge degree.
+
+\subsection{Baseline codes and local trade pruning}
+
+Our verifier dual-checks three baseline codes (via both XOR bitmask Hamming distance and sorted-support intersection merging):
+\begin{itemize}
+  \item $n=51$, $26$ words, weight $8$, $d_{\min}=14$ (distances $\{14:322,\,16:3\}$, column heights $\{4:47,\,5:4\}$);
+  \item $n=52$, $27$ words, weight $8$, $d_{\min}=14$ (distances $\{14:351\}$, heights $\{3:7,\,4:30,\,5:15\}$);
+  \item $n=53$, $31$ words, weight $8$, $d_{\min}=14$ (distances $\{14:465\}$, heights $\{4:20,\,5:30,\,6:3\}$).
+\end{itemize}
+Modules \texttt{Trade.lean} and \texttt{Trade/Gate.lean} formalize the arithmetic behind local trade pruning around these baselines: column deficit lower bounds (\texttt{column}, \texttt{columns}), the global hole cap $L \le 2$ (\texttt{leaveCap}), the external candidate pool bounds (at most 4 conflicts and at most 6 total exceptions, \texttt{poolCap}), and the root gate requiring at least $t-1$ clean replacement words when removing $t \le 4$ baseline words (\texttt{rootGate}). Module \texttt{Orbit.lean} adds order-3 quotient arithmetic gates (\texttt{budget}, \texttt{fourCap}, \texttt{doubleNeedsTwo}, \texttt{oneFour}, \texttt{noPure}, \texttt{quotientCap}).
+
+\subsection{Length 52 (28 words): eliminating both single-six skeletons}
+
+For $(n,M)=(52,28)$, \texttt{Profiles.counts52} gives $h_5 + 2h_6 = 16 + h_3$ and $h_4 + 2h_3 = 36 + h_6$, while \texttt{row52} gives $r_5(p) + 2r_6(p) + \ell(p) = 3 + r_3(p)$.
+
+\begin{proposition}[Length-52 defect reduction]\label{prop:cw52}
+Any $(52,14,8)$ code of size 28 satisfies $h_6 = 0$, leaving 6 canonical defect skeletons from the initial 8.
+\end{proposition}
+\begin{proof}[Outline and formal check]
+If two height-6 columns $A,B$ existed, then $h_3=L=0$ and $h_5=12$. Every point lies in at most one height-6 column (\texttt{uniqueSixAtPoint}), so $A$ and $B$ are disjoint. Partitioning the remaining 50 columns into $36$ meeting both, $12$ meeting one, and $2$ meeting neither yields a slice identity (\texttt{cutIdentity}) refuted on either a residual height-4 column or the exterior three points of a shared height-5 column (\texttt{doubleSixCut}).
+
+If a single height-6 column $A$ exists, then $h_3 + L = 1$ and $h_5 = 14 + h_3$. Exterior capacity (\texttt{singleSixCut}) forces a hole to miss $A$ (skeleton \texttt{52-26-0}) and a triple column to meet $A$ in one point (skeleton \texttt{52-36-1}). The 42 other columns meeting $A$ are distinct; the 9 remaining columns miss $A$ and have total height $22 \cdot 2 = 44$, forcing a unique disjoint height-4 column $B$ (\texttt{Cuts.residualGraph}). Each of the 4 points of $B$ lies in at most one height-5 column disjoint from $A$, and the $6+h_3$ height-5 columns meeting $A$ hit $B$ at most once each, giving total height-5 incidence on $B$ at most $10 + h_3$. Summing the point identity over $B$ gives at least $12 - L = 11 + h_3$, a contradiction (\texttt{Cuts.eliminateSingleSix}, \texttt{disjointFourImpossible}).
+\end{proof}
+
+Both C++20 (\texttt{checks/six.cpp}) and an independent Python checker enumerate all $\binom{22}{4} - \binom{20}{2} = 7{,}125$ legal exterior 4-sets for \texttt{52-26-0} and \texttt{52-36-1}, confirming minimum demand $7 > 6$ and $8 > 7$ respectively ($0$ survivors).
+
+\subsection{Length 53 (32 words): eight skeletons and involutions}
+
+For $(n,M)=(53,32)$, \texttt{Profiles.shape53} rules out height-3 and height-6 columns, leaving exactly $h_4 = 9$, $h_5 = 44$, and $L = 2$. Normalizing the two missing edges and their incident height-4 columns produces 8 canonical defect skeletons: two with adjacent holes (\texttt{53-V0}, \texttt{53-V1}) and six with disjoint holes (\texttt{53-M0}, \texttt{53-M1}, \texttt{53-M2a}, \texttt{53-M2d}, \texttt{53-M3}, \texttt{53-M4}).
+
+Under a nontrivial order-2 automorphism fixing $f$ words, \texttt{Profiles.\allowbreak paired53}, \texttt{fixedCap}, and \texttt{tenFixed} restrict $f$ to $\{2,4,6,8\}$. Counting fixed and moving column orbits ($b,q,c,h,u,v,x,y,z,a,k,m$) in \texttt{Cuts.lean} eliminates $f=8$ completely (\texttt{excludeEight}) and narrows the remaining fixed-word counts (\allowbreak\texttt{twoFixed}, \texttt{fourFixed}, \texttt{sixFixed}, \allowbreak\texttt{fixedMatching}, \allowbreak\texttt{matchingLinks}). Table~\ref{tab:cw} summarizes both lengths, matching both \texttt{checks/\allowbreak involution.cpp} and Python exactly.
+
+\begin{table}[ht]
+\centering
+\caption{Constant-weight structural reductions (necessary conditions only; no exhaustive search over general designs). For length 53, involution counts list $(\text{base}, \text{local}, \text{final})$ integer profiles surviving \texttt{involution.cpp} and \texttt{Cuts.lean}.}
+\label{tab:cw}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{1.65in}l>{\raggedright\arraybackslash}p{1.4in}@{}}
+\toprule
+Cell $(n,M)$ & Skeleton reduction & Involution $f$ & Profiles / surviving skeletons \\
+\midrule
+$(52,28)$ & 8 $\to$ 6 (\texttt{52-26-0}, \texttt{52-36-1} ruled out) & -- & 7,125 4-sets each; 0 survivors \\
+$(53,32)$ & 8 skeletons ($h_4=9$, $h_5=44$, $L=2$) & $f=2$ & $(7,7,7)$; M0, M2a, M2d, M4 \\
+$(53,32)$ & -- & $f=4$ & $(10,10,10)$; M0, M2d, M4, V0, V1 \\
+$(53,32)$ & -- & $f=6$ & $(21,3,3)$; M0, V0 \\
+$(53,32)$ & -- & $f=8$ & $(16,2,0)$; none \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Quaternary Five-Dimensional Linear Codes near \texorpdfstring{$[61,5,44]_4$}{[61,5,44]\textunderscore 4}}
+
+Write $\mathbb{F}_4 = \mathbb{F}_2[\omega]/(\omega^2+\omega+1)$, encoded by digits $0,1,2,3$ for $0,1,\omega,\omega^2$.
+
+\subsection{Dual-verified censuses of fixed witnesses}
+
+We algebraically regenerate the cyclic $[65,8,44]_4$ mother code $g(X)=(X^{65}+1)/h(X)$ over $\mathbb{F}_4$, verifying root order $65$ and $43$ consecutive BCH zeros. Two independent engines (4+4 bitplane split and projective scalar enumeration) agree on its weight distribution $\{44:18720,\,48:16380,\,52:30240,\,64:195\}$ and its exact 4-column zero-incidence count $\binom{65}{4}\cdot 256 = 173{,}322{,}240$ (\texttt{Section.fourthMoment}).
+
+Shortening on the last three coordinates gives \texttt{code62} ($[62,5,44]_4$). Its columns at indices $28$ and $33$ are projectively identical; puncturing index $33$ produces \texttt{projective61} ($61$ distinct points in $\mathrm{PG}(4,4)$) with minimum distance $43$. Table~\ref{tab:q4-codes} lists all six dual-verified 5-dimensional witnesses (checked by both direct $\mathbb{F}_4$ linear combinations and projective hyperplane incidence over all $341$ hyperplanes).
+
+\begin{table}[ht]
+\centering
+\caption{Dual-verified weight censuses of fixed quaternary linear codes.}
+\label{tab:q4-codes}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lcc>{\raggedright\arraybackslash}p{2.35in}@{}}
+\toprule
+File & $[n,k,d]_4$ & Projective & Nonzero weight distribution \\
+\midrule
+\texttt{mother65.txt} & $[65,8,44]_4$ & -- & $44:18720,\;48:16380,\;52:30240,\;64:195$ \\
+\texttt{code62.txt} & $[62,5,44]_4$ & no & $44:570,\;48:255,\;52:198$ \\
+\texttt{code61.txt} & $[61,5,43]_4$ & no & $43:402,\;44:168,\;47:204,\;48:51,\;51:162,\;52:36$ \\
+\texttt{projective61.txt} & $[61,5,43]_4$ & yes & $43:390,\;44:180,\;47:180,\;48:75,\;51:198$ \\
+\texttt{alternative61.txt} & $[61,5,43]_4$ & no & $43:402,\;44:168,\;47:204,\;48:51,\;51:162,\;52:36$ \\
+\texttt{witness46.txt} & $[46,5,32]_4$ & -- & $32:171,\;33:408,\;34:108,\;35:48,\;36:96,\;37:48,$ \\
+ & & & $38:24,\;40:36,\;41:72,\;42:12$ \\
+\texttt{witness44.txt} & $[44,5,30]_4$ & -- & $30:81,\;31:285,\;32:243,\;33:96,\;34:87,\;35:66,$ \\
+ & & & $36:30,\;37:15,\;38:30,\;39:63,\;40:24,\;41:3$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Shared-subcode obstruction against \texorpdfstring{$[65,8,44]_4$}{[65,8,44]\textunderscore 4}}
+
+The exact zero-incidence equality in \texttt{mother65.txt} implies that every four columns are linearly independent, so any 5-dimensional subcode $V$ has at most $z \le 3$ all-zero columns. To turn $V$ into $[61,5,\ge 44]_4$ by deleting 6 columns and adding 2 arbitrary new columns, every projective weight-44 point of $V$ must vanish on at least 4 of the 6 deleted columns. Writing $A,B$ for the counts of projective weight-44 and weight-64 points and $J$ for proportional pairs of nonzero columns in $V$, the quadratic weight moment gives $A + 6B = 78 + 18z + 6z^2 + 4J$ with $B \le 1$ (and $B=0$ for $z \ge 2$). Evaluating the column-zero bounds and overlap corrections for $z \in \{0,1,2,3\}$ yields contradictions in all four cases (\texttt{Section.minRays}, \texttt{hyperplaneBound}, \texttt{coverage0}--\texttt{coverage3}, \texttt{overlap}, \texttt{parallel}). Thus every 5-dimensional subcode of \texttt{mother65.txt} shares at most 58 columns (counted with multiplicity) with any hypothetical $[61,5,44]_4$ code.
+
+\subsection{Projective reduction for general \texorpdfstring{$[61,5,44]_4$}{[61,5,44]\textunderscore 4} codes}
+
+Suppose a $[61,5,44]_4$ code exists. Plane and line bounds restrict hyperplane intersections to at most $17$, planes to at most $6$, and lines to at most $3$ (\texttt{Section.cap61}). Removing a putative double point leaves 59 points in $\mathrm{PG}(3,4)$ whose plane deficits $\Delta \in \{0,4,15\}$ violate $\sum \Delta = 36$, $\sum \Delta^2 = 304$ (\texttt{residual59}, \texttt{double61}), so the code is projective (61 distinct points in $\mathrm{PG}(4,4)$).
+
+Define the hyperplane deficit $\delta_H = 17 - |H \cap S|$. Hermitian odd-weight counts $W \in \{0,256,128,192,160,176\}$ rule out odd deficits (\texttt{Dual.grade}), and plane/arc counts eliminate $\delta_H \in \{2,6,10,14\}$ (\texttt{arcs}, \texttt{fourDiv}). Every nonzero weight is therefore divisible by 4, and the dual multiset has total weight $153$ with weights in $\{1,2,3,4\}$. Localizing to any code point produces a 25-point multiset in $\mathrm{PG}(3,4)$ with plane weights in $\{1,5,9\}$; letting $f$ denote the number of 5-point hyperplanes (dual multiplicity 3) and $k(P)$ the number of 9-point hyperplanes through $P$, \texttt{Dual.kTen}, \texttt{kNine}, \texttt{kEight}, \texttt{plain}, and \texttt{onePoint} eliminate $f=0$ (both with and without a 1-point hyperplane). When $f > 0$, \texttt{Dual.splitR} and \texttt{splitAt} exclude $k(P)=7$, leaving $k(P) \le 6$. Double counting around a 5-point section then forces $4 \le f \le 12$ (\texttt{Dual.splits}). Table~\ref{tab:spectra} lists all 9 candidate projective weight spectra; these are necessary conditions, not realized codes.
+
+\begin{table}[ht]
+\centering
+\caption{All 9 candidate projective weight spectra for a hypothetical $[61,5,44]_4$ code ($4 \le f \le 12$). Multiply projective message counts by 3 for actual codeword counts. Column $T = 174 - 4f$ lists the number of 3-point lines.}
+\label{tab:spectra}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$f$ & Wt 44 ($246-f$) & Wt 48 ($37+3f$) & Wt 52 ($58-3f$) & Wt 56 ($f$) & $T$ \\
+\midrule
+4 & 242 & 49 & 46 & 4 & 158 \\
+5 & 241 & 52 & 43 & 5 & 154 \\
+6 & 240 & 55 & 40 & 6 & 150 \\
+7 & 239 & 58 & 37 & 7 & 146 \\
+8 & 238 & 61 & 34 & 8 & 142 \\
+9 & 237 & 64 & 31 & 9 & 138 \\
+10 & 236 & 67 & 28 & 10 & 134 \\
+11 & 235 & 70 & 25 & 11 & 130 \\
+12 & 234 & 73 & 22 & 12 & 126 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The audited triple-point local enumeration histogram (\allowbreak\texttt{data/q4/\allowbreak triple\_\allowbreak lift\_\allowbreak histogram.txt}) records $10{,}000{,}000$ height-pair configurations, $9{,}564$ modulo-4 matches, and $6{,}753$ passing configurations distributed across $k=0,\dots,7$ as $[915,\allowbreak 2016,\allowbreak 1908,\allowbreak 1080,\allowbreak 594,\allowbreak 216,\allowbreak 24,\allowbreak 0]$ across $15$ incidence histograms, independently confirming $k=7$ vanishes.
+
+\section{Lean 4.36.0 Verification, Negative Controls, and Hygiene}
+
+All 7 Lean files import only \texttt{Init} (with \texttt{Trade.Gate} importing \texttt{Trade}) and contain zero \texttt{set\_option} directives, zero \texttt{sorry}, zero \texttt{admit}, and zero \texttt{native\_decide}. Table~\ref{tab:lean} gives per-module theorem counts and cold single-core timings. All 103 explicit theorems depend only on subsets of $\{\texttt{Classical.choice}, \texttt{Quot.sound}, \texttt{propext}\}$; \texttt{Section.fourthMoment} uses zero axioms. Every module replays cleanly via \texttt{lake env leanchecker -v}.
+
+\begin{table}[ht]
+\centering
+\caption{Cold single-core Lean 4.36.0 compilation and \texttt{lake env leanchecker -v} replay timings (wall seconds) for all 7 pure-\texttt{Init} files (zero \texttt{set\_option}). Peak child RSS across the full verifier was $1{,}291{,}144$~KiB ($1.231$~GiB).}
+\label{tab:lean}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{2.25in}rrr@{}}
+\toprule
+Module & Scope & Theorems & Compile (s) & Replay (s) \\
+\midrule
+\texttt{Trade} & Local trade deficit arithmetic & 4 & 1.57 & 4.06 \\
+\texttt{Trade.Gate} & Hole cap, pool cap, clean-word root gate & 4 & 1.65 & 3.17 \\
+\texttt{Orbit} & Order-3 constant-weight quotient arithmetic & 6 & 3.57 & 4.12 \\
+\texttt{Profiles} & Length-52/53 counts, double-six, involution caps & 11 & 11.04 & 6.76 \\
+\texttt{Cuts} & Single-six elimination and $f \in \{2,4,6,8\}$ profiles & 31 & 102.02 & 20.39 \\
+\texttt{Section} & Bitplane censuses ($44,61$), 58-col obstruction, caps & 28 & 13.30 & 12.53 \\
+\texttt{Dual} & Four-divisibility, 25-pt lemmas, $4 \le f \le 12$ & 19 & 9.91 & 3.66 \\
+\midrule
+Total (7) & Pure \texttt{Init}, zero \texttt{set\_option}/\texttt{sorry} & 103 & 143.06 & 54.69 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The self-contained verifier \texttt{verify\_all.py} runs eight fail-closed gates over 29 pure-source files ($109{,}790$ bytes total, largest file $43{,}547$ bytes):
+\begin{enumerate}
+  \item Source hygiene (zero symlinks, binaries, emails, private IPs, absolute paths, forbidden Lean tokens, or \texttt{set\_option}), acyclic import graph, and exact parity of all 10 bitplane constants in \texttt{Section.lean} against \texttt{witness44.txt} and \texttt{projective61.txt}.
+  \item Dual-engine verification of the three constant-weight baselines ($51,52,53$), exact regeneration of all 16 canonical skeletons, budget and capacity checks, and slice certificate $[0,-1,1,0,2,1,1]$.
+  \item Compilation (\texttt{-std=c++20 -Wall -Wextra -Werror -O1}) and Python cross-check of \texttt{six.cpp} and \texttt{involution.cpp}.
+  \item Algebraic regeneration of $[65,8,44]_4$, 43 consecutive BCH zeros, and dual census verification.
+  \item Dual-engine ($\mathbb{F}_4$ linear combinations and projective hyperplane incidence) verification of all 6 fixed 5-dimensional quaternary witnesses.
+  \item Projective incidence arithmetic, all 9 candidate weight spectra ($4 \le f \le 12$), and validation of the audited triple-point histogram.
+  \item Cold from-source Lean 4.36.0 compilation, 100\% axiom coverage across 103 explicit theorems, and \texttt{lake env leanchecker -v} replay on all 7 modules.
+  \item All 32 built-in destructive negative controls: 20 quaternary/\allowbreak incidence/\allowbreak histogram mutations (6 each on \texttt{verify} and \texttt{certify}, parent shift, root order, three-hole error, omitted rank-4, extra triple, lost $r=19$ term, fake $k=7$, lost $k=6$ row), 6 constant-weight structure mutations, and 6 constant-weight code mutations.
+\end{enumerate}
+
+A full single-core cold run (\texttt{env -i}, \texttt{OMP\_\allowbreak NUM\_\allowbreak THREADS=1}, \texttt{LEAN\_\allowbreak NUM\_\allowbreak THREADS} unset, \texttt{nice -n 10}, \texttt{taskset -c 0}) passed in $203.02$~s with peak child RSS $1{,}291{,}144$~KiB. Four independent out-of-band disk tamper tests on unpacked copies of the archive (corrupting \allowbreak\texttt{projective61.txt}, injecting \texttt{sorry} into \allowbreak\texttt{Profiles.lean}, flipping $k=7$ in \allowbreak\texttt{triple\_\allowbreak lift\_\allowbreak histogram.txt}, and injecting an email into \texttt{README.md}) all exited with code 1 at the expected gates.
+
+\section{Limitations and Open Questions}
+
+Closing $A(52,14,8)$ requires resolving the 6 surviving defect skeletons with $h_6=0$ (or finding a 28-word code directly). Closing $A(53,14,8)$ requires resolving the 8 skeletons without symmetry assumptions, since our involution bounds permit codes with trivial automorphism group as well as $f \in \{2,4,6\}$. On the quaternary side, global compatibility of the local 25-point configurations for $4 \le f \le 12$ remains open, as do extensions from alternative mother codes or three or more new columns beyond $[65,8,44]_4$. Formalizing the geometric incidence derivations themselves in Lean remains future work.
+
+\begin{thebibliography}{16}
+
+\bibitem{brouwer1990}
+A.~E.~Brouwer, J.~B.~Shearer, N.~J.~A.~Sloane, and W.~D.~Smith,
+\emph{A new table of constant weight codes},
+IEEE Trans.\ Inform.\ Theory \textbf{36} (1990), no.~6, 1334--1380,
+doi:\href{https://doi.org/10.1109/18.59932}{10.1109/18.59932}.
+
+\bibitem{smith2006}
+D.~H.~Smith, L.~A.~Hughes, and S.~Perkins,
+\emph{A new table of constant weight codes of length greater than 28},
+Electron.\ J.\ Combin.\ \textbf{13} (2006), no.~1, Article A2,
+doi:\href{https://doi.org/10.37236/1162}{10.37236/1162}.
+
+\bibitem{johnson1962}
+S.~Johnson,
+\emph{A new upper bound for error-correcting codes},
+IEEE Trans.\ Inform.\ Theory \textbf{8} (1962), no.~3, 203--207,
+doi:\href{https://doi.org/10.1109/TIT.1962.1057714}{10.1109/TIT.1962.1057714}.
+
+\bibitem{brouwertable}
+A.~E.~Brouwer,
+\emph{Bounds for binary constant weight codes ($d=14$)},
+\url{https://aeb.win.tue.nl/codes/Andw.html}.
+
+\bibitem{burgess2024}
+Andrea C.~Burgess, Peter Danziger, Daniel Horsley, and Muhammad Tariq Javed,
+\emph{Packing designs with large block size},
+arXiv:\href{https://arxiv.org/abs/2410.22607}{2410.22607v2} (2024).
+
+\bibitem{rosin2026}
+Christopher D.~Rosin,
+\emph{Automated discovery of improved constant weight binary codes},
+arXiv:\href{https://arxiv.org/abs/2603.00174}{2603.00174v1} (2026).
+
+\bibitem{echols2026}
+William Echols,
+\emph{New lower bounds for constant-weight codes via seeded bit-swap tabu search},
+arXiv:\href{https://arxiv.org/abs/2608.13906}{2608.13906v1} (2026).
+
+\bibitem{griesmer1960}
+J.~H.~Griesmer,
+\emph{A bound for error-correcting codes},
+IBM J.\ Res.\ Dev.\ \textbf{4} (1960), no.~5, 532--542,
+doi:\href{https://doi.org/10.1147/rd.45.0532}{10.1147/rd.45.0532}.
+
+\bibitem{dodunekov1998}
+Stefan Dodunekov and Juriaan Simonis,
+\emph{Codes and projective multisets},
+Electron.\ J.\ Combin.\ \textbf{5} (1998), no.~1, Paper R37,
+doi:\href{https://doi.org/10.37236/1375}{10.37236/1375}.
+
+\bibitem{ward1998}
+Harold N.~Ward,
+\emph{Divisibility of codes meeting the Griesmer bound},
+J.\ Combin.\ Theory Ser.\ A \textbf{83} (1998), no.~1, 79--93,
+doi:\href{https://doi.org/10.1006/jcta.1997.2864}{10.1006/jcta.1997.2864}.
+
+\bibitem{edel1999}
+Yves Edel and J\"urgen Bierbrauer,
+\emph{41 is the largest size of a cap in $\mathrm{PG}(4,4)$},
+Des.\ Codes Cryptogr.\ \textbf{16} (1999), no.~2, 151--160,
+doi:\href{https://doi.org/10.1023/A:1008389013117}{10.1023/A:1008389013117}.
+
+\bibitem{landjev1999}
+Ivan N.~Landjev and Tatsuya Maruta,
+\emph{On the minimum length of quaternary linear codes of dimension five},
+Discrete Math.\ \textbf{202} (1999), no.~1--3, 145--161,
+doi:\href{https://doi.org/10.1016/S0012-365X(98)00354-9}{10.1016/S0012-365X(98)00354-9}.
+
+\bibitem{grassl}
+Markus Grassl,
+\emph{Bounds on the minimum distance of linear codes and quantum codes: $[61,5]_4$},
+\url{https://www.codetables.de/BKLC/BKLC.php?q=4&n=61&k=5}.
+
+\bibitem{maruta}
+Tatsuya Maruta,
+\emph{Griesmer bound for linear codes over $\mathbb{F}_4$, dimension $5$},
+\url{https://mars39.lomo.jp/opu/bound4_5.htm}.
+
+\bibitem{huffman2003}
+W.~Cary Huffman and Vera Pless,
+\emph{Fundamentals of Error-Correcting Codes},
+Cambridge University Press, Cambridge, 2003,
+doi:\href{https://doi.org/10.1017/CBO9780511807077}{10.1017/CBO9780511807077}.
+
+\bibitem{demoura2021}
+Leonardo de Moura and Sebastian Ullrich,
+\emph{The Lean 4 Theorem Prover and Programming Language},
+in \emph{Automated Deduction -- CADE 28},
+Lecture Notes in Computer Science, Vol.~12699, Springer, 2021, pp.~625--635,
+doi:\href{https://doi.org/10.1007/978-3-030-79876-5_37}{10.1007/978-3-030-79876-5\_37}.
+
+\end{thebibliography}
+
+\end{document}

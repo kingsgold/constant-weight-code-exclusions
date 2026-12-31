@@ -1,0 +1,28 @@
+name = "CodeExclusions"
+version = "1.0.0"
+defaultTargets = ["Trade", "Orbit", "Profiles", "Cuts", "Section", "Dual"]
+leanOptions = [{ name = "Elab.async", value = false }]
+
+[[lean_lib]]
+name = "Trade"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Orbit"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Profiles"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Cuts"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Section"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Dual"
+srcDir = "lean"

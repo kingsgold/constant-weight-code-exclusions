@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "Unconditional Constant-Weight (52,28) Two-Class Elimination and (53,32) Involution Reduction",
+    "upload_type": "software",
+    "publication_date": "2026-12-31",
+    "creators": [
+      {
+        "name": "Li, Zining",
+        "affiliation": "Independent Researcher"
+      }
+    ],
+    "description": "Audited constant-weight code structural eliminations (`r04_codex`): - **Length 52, 28 words**: unconditionally eliminates classes `52-26-0` and `52-36-1` (reducing 8 candidate classes to 6) via two independent algorithms checking 7,125 candidates with 0 survivors. - **Length 53, 32 words**: eliminates involutions with 8 fixed points (reducing fixed-point counts from `{2,4,6,8}` to `{2,4,6}`); M1 and M3 allow no involution. Limitations: No new code and no global impossibility proof is claimed; involution-free branches and remaining classes stay open.",
+    "access_right": "open",
+    "license": "mit-license",
+    "keywords": [
+      "constant-weight codes",
+      "coding theory",
+      "combinatorial design",
+      "exact search"
+    ],
+    "version": "1.0.0",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/kingsgold/constant-weight-code-exclusions",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      }
+    ]
+  }
+}

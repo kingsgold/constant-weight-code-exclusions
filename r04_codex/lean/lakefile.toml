@@ -1,0 +1,5 @@
+name = "sprint"
+defaultTargets = ["Cuts"]
+
+[[lean_lib]]
+name = "Cuts"

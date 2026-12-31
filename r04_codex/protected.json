@@ -1,0 +1,2292 @@
+{
+ "../AGENTS.md": [
+  2181,
+  1797704582444823573,
+  80818492
+ ],
+ "../RESEARCH_BRIEF.md": [
+  3342,
+  1797704582444823573,
+  80818493
+ ],
+ "../experiments.md": [
+  2320,
+  1797708162921616482,
+  80828782
+ ],
+ "../r00_phase0/Andw_d14_excerpt.html": [
+  686,
+  1797705827351866503,
+  80822053
+ ],
+ "../r00_phase0/STEP0_SOTA_AND_GO_NOGO.md": [
+  3570,
+  1797705863183954073,
+  80822548
+ ],
+ "../r00_phase0/a51.14.8.26.txt": [
+  1352,
+  1797705827351866503,
+  80822054
+ ],
+ "../r00_phase0/frontier.json": [
+  622,
+  1797705827351866503,
+  80822052
+ ],
+ "../r01/METHOD.md": [
+  3282,
+  1797706475629453127,
+  80828470
+ ],
+ "../r01/baseline.lock": [
+  1391,
+  1797705995112276494,
+  80824021
+ ],
+ "../r01/first/check": [
+  17240,
+  1797705994052273903,
+  80824016
+ ],
+ "../r01/first/cpp.json": [
+  778,
+  1797705995100276464,
+  80824020
+ ],
+ "../r01/first/python.json": [
+  778,
+  1797705994996276210,
+  80824018
+ ],
+ "../r01/lean/.lake/build/ir/Trade/Gate.c": [
+  2600,
+  1797706296449013069,
+  80826639
+ ],
+ "../r01/lean/.lake/build/ir/Trade/Gate.c.hash": [
+  16,
+  1797706296481013148,
+  80826642
+ ],
+ "../r01/lean/.lake/build/ir/Trade/Gate.setup.json": [
+  241,
+  1797706295821011527,
+  80826625
+ ],
+ "../r01/lean/.lake/build/ir/Trade.c": [
+  2192,
+  1797705947516160173,
+  80823588
+ ],
+ "../r01/lean/.lake/build/ir/Trade.c.hash": [
+  16,
+  1797705947548160251,
+  80823591
+ ],
+ "../r01/lean/.lake/build/ir/Trade.setup.json": [
+  125,
+  1797705946708158198,
+  80823070
+ ],
+ "../r01/lean/.lake/build/lib/lean/Trade/Gate.ilean": [
+  2836,
+  1797706296449013069,
+  80826638
+ ],
+ "../r01/lean/.lake/build/lib/lean/Trade/Gate.ilean.hash": [
+  16,
+  1797706296481013148,
+  80826641
+ ],
+ "../r01/lean/.lake/build/lib/lean/Trade/Gate.olean": [
+  174632,
+  1797706296445013059,
+  80826637
+ ],
+ "../r01/lean/.lake/build/lib/lean/Trade/Gate.olean.hash": [
+  16,
+  1797706296477013138,
+  80826640
+ ],
+ "../r01/lean/.lake/build/lib/lean/Trade/Gate.trace": [
+  2269,
+  1797706296481013148,
+  80826643
+ ],
+ "../r01/lean/.lake/build/lib/lean/Trade.ilean": [
+  3511,
+  1797705947516160173,
+  80823587
+ ],
+ "../r01/lean/.lake/build/lib/lean/Trade.ilean.hash": [
+  16,
+  1797705947548160251,
+  80823590
+ ],
+ "../r01/lean/.lake/build/lib/lean/Trade.olean": [
+  276160,
+  1797705947512160163,
+  80823586
+ ],
+ "../r01/lean/.lake/build/lib/lean/Trade.olean.hash": [
+  16,
+  1797705947544160242,
+  80823589
+ ],
+ "../r01/lean/.lake/build/lib/lean/Trade.trace": [
+  2090,
+  1797705947548160251,
+  80823592
+ ],
+ "../r01/lean/Trade/Gate.lean": [
+  1448,
+  1797706288128992636,
+  80826538
+ ],
+ "../r01/lean/Trade.lean": [
+  1924,
+  1797705943788151063,
+  80822981
+ ],
+ "../r01/lean/lake-manifest.json": [
+  137,
+  1797705897352037576,
+  80823064
+ ],
+ "../r01/lean/lakefile.toml": [
+  71,
+  1797705891276022727,
+  80822980
+ ],
+ "../r01/lean/lean-toolchain": [
+  25,
+  1797705891276022727,
+  80822978
+ ],
+ "../r01/primary/probe": [
+  22520,
+  1797706067076452367,
+  80824752
+ ],
+ "../r01/primary/probe52.json": [
+  12354,
+  1797706067564453560,
+  80824754
+ ],
+ "../r01/primary/probe53.json": [
+  5035,
+  1797706067828454205,
+  80824756
+ ],
+ "../r01/primary/recover52.json": [
+  150,
+  1797706067084452386,
+  80824753
+ ],
+ "../r01/primary/recover53.json": [
+  157,
+  1797706067568453570,
+  80824755
+ ],
+ "../r01/probe.cpp": [
+  4784,
+  1797706218760823070,
+  80824580
+ ],
+ "../r01/probe.lock": [
+  1332,
+  1797706441193368554,
+  80828004
+ ],
+ "../r01/run_probe.sh": [
+  501,
+  1797706061600438984,
+  80824662
+ ],
+ "../r01/seed.py": [
+  692,
+  1797705931708121540,
+  80823421
+ ],
+ "../r01/seeds/52.txt": [
+  1431,
+  1797705958416186811,
+  80823730
+ ],
+ "../r01/seeds/53.txt": [
+  1674,
+  1797705958624187319,
+  80823741
+ ],
+ "../r01/trades/probe": [
+  27432,
+  1797706254212909712,
+  80826138
+ ],
+ "../r01/trades/probe52.json": [
+  12453,
+  1797706255224912184,
+  80826140
+ ],
+ "../r01/trades/probe53.json": [
+  5125,
+  1797706255764913504,
+  80826142
+ ],
+ "../r01/trades/recover52.json": [
+  150,
+  1797706254228909750,
+  80826139
+ ],
+ "../r01/trades/recover53.json": [
+  157,
+  1797706255232912204,
+  80826141
+ ],
+ "../r02/PLAN.md": [
+  1163,
+  1797707257783374055,
+  80843035
+ ],
+ "../r02/REDUCTION.md": [
+  9050,
+  1797708086829427828,
+  80850346
+ ],
+ "../r02/calibrate.sh": [
+  806,
+  1797708049365334944,
+  80850585
+ ],
+ "../r02/calibration/A.txt": [
+  34,
+  1797708111233488332,
+  80851046
+ ],
+ "../r02/calibration/B.txt": [
+  37,
+  1797708111381488699,
+  80851047
+ ],
+ "../r02/calibration/D.txt": [
+  46,
+  1797708111421488799,
+  80851048
+ ],
+ "../r02/calibration/P.txt": [
+  54,
+  1797708111209488273,
+  80851044
+ ],
+ "../r02/calibration/Q.txt": [
+  94,
+  1797708111213488283,
+  80851045
+ ],
+ "../r02/calibration/clique": [
+  26104,
+  1797708111205488263,
+  80851043
+ ],
+ "../r02/calibration/frames.txt": [
+  158,
+  1797708111729489562,
+  80851049
+ ],
+ "../r02/clique.cpp": [
+  5281,
+  1797707884032925039,
+  80844963
+ ],
+ "../r02/fixed.py": [
+  1953,
+  1797707385455688928,
+  80843876
+ ],
+ "../r02/initial/A.txt": [
+  34,
+  1797707561432125223,
+  80845287
+ ],
+ "../r02/initial/B.txt": [
+  37,
+  1797707561548125510,
+  80845288
+ ],
+ "../r02/initial/P.txt": [
+  54,
+  1797707561420125193,
+  80845286
+ ],
+ "../r02/initial/clique": [
+  37960,
+  1797707561412125173,
+  80845285
+ ],
+ "../r02/lean/Orbit.lean": [
+  1551,
+  1797707774368653151,
+  80847179
+ ],
+ "../r02/lean/lakefile.toml": [
+  71,
+  1797707774368653151,
+  80847178
+ ],
+ "../r02/lean/lean-toolchain": [
+  25,
+  1797707774368653151,
+  80847177
+ ],
+ "../r02/lift.py": [
+  2668,
+  1797707748584589226,
+  80846795
+ ],
+ "../r02/list52.py": [
+  89,
+  1797707455103861605,
+  80844319
+ ],
+ "../r02/main/A.txt": [
+  34,
+  1797707780744668959,
+  80847253
+ ],
+ "../r02/main/B.txt": [
+  37,
+  1797707780844669207,
+  80847254
+ ],
+ "../r02/main/D.txt": [
+  46,
+  1797707780872669276,
+  80847255
+ ],
+ "../r02/main/P.txt": [
+  54,
+  1797707780728668920,
+  80847252
+ ],
+ "../r02/main/clique": [
+  37960,
+  1797707780724668910,
+  80847251
+ ],
+ "../r02/pg3.txt": [
+  182,
+  1797707754860604786,
+  80846860
+ ],
+ "../r02/profiles.py": [
+  3119,
+  1797707852396846605,
+  80843451
+ ],
+ "../r02/protected.lock": [
+  1774,
+  1797708111733489572,
+  80851050
+ ],
+ "../r02/stars.py": [
+  966,
+  1797707290919455435,
+  80843226
+ ],
+ "../r03_pi/Andw_d14_live.html": [
+  1892,
+  1798394764569876785,
+  87620084
+ ],
+ "../r03_pi/PLAN.md": [
+  1357,
+  1798394764581876772,
+  87620085
+ ],
+ "../r03_pi/REDUCTION.md": [
+  5581,
+  1798397461239012804,
+  87674642
+ ],
+ "../r03_pi/SEARCH.md": [
+  2674,
+  1798397906234538215,
+  87692820
+ ],
+ "../r03_pi/STATUS.md": [
+  1257,
+  1798398169398258886,
+  87703599
+ ],
+ "../r03_pi/bundle.py": [
+  482,
+  1798397767122686578,
+  87646466
+ ],
+ "../r03_pi/check.py": [
+  2710,
+  1798396690783833516,
+  87637875
+ ],
+ "../r03_pi/closeout.py": [
+  1434,
+  1798397803902647353,
+  87688692
+ ],
+ "../r03_pi/cold.sh": [
+  626,
+  1798397836414612678,
+  87689844
+ ],
+ "../r03_pi/cpu_walk.cpp": [
+  3551,
+  1798397629298833568,
+  87681813
+ ],
+ "../r03_pi/experiments.md": [
+  1519,
+  1798398169398258886,
+  87703600
+ ],
+ "../r03_pi/frames.py": [
+  2657,
+  1798396864455648983,
+  87643263
+ ],
+ "../r03_pi/gpu_driver.py": [
+  2359,
+  1798397767126686574,
+  87646465
+ ],
+ "../r03_pi/launch.py": [
+  2545,
+  1798398026706410076,
+  87647506
+ ],
+ "../r03_pi/lead_audit/audit_r03_pi.json": [
+  5590,
+  1798398121834309282,
+  87701433
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/audit.json": [
+  5590,
+  1798398121830309287,
+  87701432
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/build.log": [
+  1271,
+  1798398115598315890,
+  87701237
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/checker.log": [
+  19,
+  1798398121630309499,
+  87701429
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/lean/.lake/build/ir/Profiles.c": [
+  1310,
+  1798398115430316068,
+  87701232
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/lean/.lake/build/ir/Profiles.c.hash": [
+  16,
+  1798398115498315996,
+  87701235
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/lean/.lake/build/ir/Profiles.setup.json": [
+  131,
+  1798398108798323095,
+  87701028
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/lean/.lake/build/lib/lean/Profiles.ilean": [
+  5055,
+  1798398115430316068,
+  87701231
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/lean/.lake/build/lib/lean/Profiles.ilean.hash": [
+  16,
+  1798398115498315996,
+  87701234
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/lean/.lake/build/lib/lean/Profiles.olean": [
+  1149480,
+  1798398115378316123,
+  87701217
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/lean/.lake/build/lib/lean/Profiles.olean.hash": [
+  16,
+  1798398115498315996,
+  87701233
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/lean/.lake/build/lib/lean/Profiles.trace": [
+  3341,
+  1798398115498315996,
+  87701236
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/lean/Profiles.lean": [
+  4770,
+  1798398108558323349,
+  87701015
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/lean/lake-manifest.json": [
+  140,
+  1798398108794323099,
+  87701022
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/lean/lakefile.toml": [
+  80,
+  1798398108558323349,
+  87701017
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/lean/lean-toolchain": [
+  25,
+  1798398108558323349,
+  87701016
+ ],
+ "../r03_pi/lead_audit/cold_0pt4cr_e/version.log": [
+  106,
+  1798398108678323222,
+  87701018
+ ],
+ "../r03_pi/lead_audit/controls.py": [
+  860,
+  1798396965191541841,
+  87646464
+ ],
+ "../r03_pi/lead_audit/cuts.py": [
+  3304,
+  1798398026698410085,
+  87679433
+ ],
+ "../r03_pi/lead_audit/formal.py": [
+  2238,
+  1798397409791067674,
+  87671638
+ ],
+ "../r03_pi/lead_audit/replay.py": [
+  5934,
+  1798397983138456239,
+  87685557
+ ],
+ "../r03_pi/lead_audit/scores.py": [
+  6836,
+  1798398026698410085,
+  87665472
+ ],
+ "../r03_pi/lead_audit/sessions.json": [
+  429,
+  1798398090522342459,
+  87700290
+ ],
+ "../r03_pi/lead_audit/test_18ys1sh3/build.log": [
+  244,
+  1798397416847060150,
+  87672073
+ ],
+ "../r03_pi/lead_audit/test_18ys1sh3/lean/Profiles.lean": [
+  4770,
+  1798397416399060626,
+  87672035
+ ],
+ "../r03_pi/lead_audit/test_18ys1sh3/lean/lake-manifest.json": [
+  140,
+  1798397416623060387,
+  87672055
+ ],
+ "../r03_pi/lead_audit/test_18ys1sh3/lean/lakefile.toml": [
+  80,
+  1798397416399060626,
+  87672037
+ ],
+ "../r03_pi/lead_audit/test_18ys1sh3/lean/lean-toolchain": [
+  25,
+  1798397416399060626,
+  87672036
+ ],
+ "../r03_pi/lead_audit/test_18ys1sh3/version.log": [
+  106,
+  1798397416507060511,
+  87672047
+ ],
+ "../r03_pi/lead_audit/test_d8wwi5r9/build.log": [
+  1271,
+  1798397507886963054,
+  87676274
+ ],
+ "../r03_pi/lead_audit/test_d8wwi5r9/checker.log": [
+  19,
+  1798397511618959074,
+  87676422
+ ],
+ "../r03_pi/lead_audit/test_d8wwi5r9/lean/.lake/build/ir/Profiles.c": [
+  1310,
+  1798397507830963114,
+  87676265
+ ],
+ "../r03_pi/lead_audit/test_d8wwi5r9/lean/.lake/build/ir/Profiles.c.hash": [
+  16,
+  1798397507874963066,
+  87676272
+ ],
+ "../r03_pi/lead_audit/test_d8wwi5r9/lean/.lake/build/ir/Profiles.setup.json": [
+  131,
+  1798397501722969628,
+  87676072
+ ],
+ "../r03_pi/lead_audit/test_d8wwi5r9/lean/.lake/build/lib/lean/Profiles.ilean": [
+  5055,
+  1798397507826963118,
+  87676264
+ ],
+ "../r03_pi/lead_audit/test_d8wwi5r9/lean/.lake/build/lib/lean/Profiles.ilean.hash": [
+  16,
+  1798397507874963066,
+  87676271
+ ],
+ "../r03_pi/lead_audit/test_d8wwi5r9/lean/.lake/build/lib/lean/Profiles.olean": [
+  1149480,
+  1798397507798963149,
+  87676256
+ ],
+ "../r03_pi/lead_audit/test_d8wwi5r9/lean/.lake/build/lib/lean/Profiles.olean.hash": [
+  16,
+  1798397507874963066,
+  87676270
+ ],
+ "../r03_pi/lead_audit/test_d8wwi5r9/lean/.lake/build/lib/lean/Profiles.trace": [
+  3341,
+  1798397507874963066,
+  87676273
+ ],
+ "../r03_pi/lead_audit/test_d8wwi5r9/lean/Profiles.lean": [
+  4770,
+  1798397501494969871,
+  87676055
+ ],
+ "../r03_pi/lead_audit/test_d8wwi5r9/lean/lake-manifest.json": [
+  140,
+  1798397501722969628,
+  87676066
+ ],
+ "../r03_pi/lead_audit/test_d8wwi5r9/lean/lakefile.toml": [
+  80,
+  1798397501494969871,
+  87676057
+ ],
+ "../r03_pi/lead_audit/test_d8wwi5r9/lean/lean-toolchain": [
+  25,
+  1798397501494969871,
+  87676056
+ ],
+ "../r03_pi/lead_audit/test_d8wwi5r9/version.log": [
+  106,
+  1798397501606969752,
+  87676064
+ ],
+ "../r03_pi/lead_audit/xor.py": [
+  984,
+  1798396690859833435,
+  87637881
+ ],
+ "../r03_pi/lean/Profiles.lean": [
+  4770,
+  1798397374919104865,
+  87649902
+ ],
+ "../r03_pi/lean/lakefile.toml": [
+  80,
+  1798396690859833435,
+  87637882
+ ],
+ "../r03_pi/lean/lean-toolchain": [
+  25,
+  1798396690871833423,
+  87637883
+ ],
+ "../r03_pi/pin.py": [
+  1453,
+  1798398026698410085,
+  87620082
+ ],
+ "../r03_pi/prior.lock": [
+  17183,
+  1798394765501875799,
+  87620119
+ ],
+ "../r03_pi/q256/PLAN.md": [
+  1157,
+  1798399175385191297,
+  87733622
+ ],
+ "../r03_pi/q256/PROOF.md": [
+  5648,
+  1798399593368744266,
+  87746842
+ ],
+ "../r03_pi/q256/STATUS.md": [
+  853,
+  1798399668480663934,
+  87750099
+ ],
+ "../r03_pi/q256/build.py": [
+  568,
+  1798399425580923714,
+  87737808
+ ],
+ "../r03_pi/q256/cold.sh": [
+  480,
+  1798399425580923714,
+  87737809
+ ],
+ "../r03_pi/q256/dual_cloud/.kaggle.lock": [
+  0,
+  1798400084200219523,
+  87770380
+ ],
+ "../r03_pi/q256/dual_cloud/BRIDGE.md": [
+  2801,
+  1798402501305651901,
+  87823592
+ ],
+ "../r03_pi/q256/dual_cloud/EIGHT.md": [
+  3017,
+  1798401496410718539,
+  87814393
+ ],
+ "../r03_pi/q256/dual_cloud/FOUR.md": [
+  2348,
+  1798402676017466040,
+  87840733
+ ],
+ "../r03_pi/q256/dual_cloud/GROUP.md": [
+  4047,
+  1798403052725065291,
+  87849598
+ ],
+ "../r03_pi/q256/dual_cloud/PLAN.md": [
+  789,
+  1798400027124280367,
+  87756947
+ ],
+ "../r03_pi/q256/dual_cloud/QUOTIENT.md": [
+  5004,
+  1798402513881638522,
+  87784083
+ ],
+ "../r03_pi/q256/dual_cloud/STATUS.md": [
+  1889,
+  1798403559616525801,
+  87859368
+ ],
+ "../r03_pi/q256/dual_cloud/TWO.md": [
+  2664,
+  1798401756638442709,
+  87820704
+ ],
+ "../r03_pi/q256/dual_cloud/batches/cwc-frame-12271925-a67d42d3/frames_public.py": [
+  10999,
+  1798399544504796525,
+  87744134
+ ],
+ "../r03_pi/q256/dual_cloud/batches/cwc-frame-12271925-a67d42d3/receipt.json": [
+  105,
+  1798399550868789719,
+  87744532
+ ],
+ "../r03_pi/q256/dual_cloud/batches/cwc-frame-12271925-a67d42d3/request.json": [
+  178,
+  1798399544504796525,
+  87744135
+ ],
+ "../r03_pi/q256/dual_cloud/batches/cwc-frame-12271925-a67d42d3/stages.log": [
+  43,
+  1798399550840789749,
+  87744136
+ ],
+ "../r03_pi/q256/dual_cloud/batches/cwc-frame-12271931-4bb10a44/frames_public.py": [
+  9156,
+  1798399862780456131,
+  87759539
+ ],
+ "../r03_pi/q256/dual_cloud/batches/cwc-frame-12271931-4bb10a44/receipt.json": [
+  105,
+  1798399883352434130,
+  87760410
+ ],
+ "../r03_pi/q256/dual_cloud/batches/cwc-frame-12271931-4bb10a44/request.json": [
+  179,
+  1798399862780456131,
+  87759540
+ ],
+ "../r03_pi/q256/dual_cloud/batches/cwc-frame-12271931-4bb10a44/stages.log": [
+  69,
+  1798399883336434147,
+  87759541
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_0cpj1vx1/public.py": [
+  18225,
+  1798400084216219507,
+  87770382
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_0cpj1vx1/receipt.json": [
+  307,
+  1798400988263257545,
+  87799151
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_0cpj1vx1/request.json": [
+  191,
+  1798400084216219507,
+  87770383
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_0cpj1vx1/stages.log": [
+  493,
+  1798400988255257552,
+  87770384
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/out/frames.json": [
+  1070,
+  1798403297000000000,
+  87854558
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/out/leaves.txt": [
+  5974,
+  1798403296000000000,
+  87854571
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/out/lists": [
+  55936,
+  1798403296000000000,
+  87854579
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/out/lists.cpp": [
+  6817,
+  1798403296000000000,
+  87854604
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/out/lists.txt": [
+  4180,
+  1798403297000000000,
+  87854641
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/out/measurements.txt": [
+  20441,
+  1798403297000000000,
+  87854644
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/out/odd.txt": [
+  7017,
+  1798403297000000000,
+  87854646
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/out/packed": [
+  47232,
+  1798403297000000000,
+  87854681
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/out/packed.cpp": [
+  6442,
+  1798403297000000000,
+  87854683
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/out/packed.txt": [
+  4181,
+  1798403297000000000,
+  87854694
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/out/s03-codetables-records.log": [
+  804,
+  1798403309088792467,
+  87854695
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/public.py": [
+  20085,
+  1798402814649318560,
+  87844736
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/receipt.json": [
+  273,
+  1798403309340792198,
+  87854698
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/recheck/lift_-1_0.txt": [
+  336,
+  1798403355284743295,
+  87855608
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/recheck/lift_-1_1.txt": [
+  336,
+  1798403355292743286,
+  87855609
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/recheck/odd_subsets.json": [
+  14735,
+  1798403355392743180,
+  87855611
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/recheck/trees.json": [
+  7806,
+  1798403355292743286,
+  87855610
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/request.json": [
+  209,
+  1798402814649318560,
+  87844737
+ ],
+ "../r03_pi/q256/dual_cloud/batches/local_kseos5uf/stages.log": [
+  906,
+  1798403309316792223,
+  87844738
+ ],
+ "../r03_pi/q256/dual_cloud/c2_lists.cpp": [
+  6817,
+  1798401400222820494,
+  87779546
+ ],
+ "../r03_pi/q256/dual_cloud/c2_packed.cpp": [
+  6442,
+  1798401400222820494,
+  87776569
+ ],
+ "../r03_pi/q256/dual_cloud/c4/MODEL.md": [
+  5698,
+  1798404101383949137,
+  87850739
+ ],
+ "../r03_pi/q256/dual_cloud/c4/ODD.md": [
+  1860,
+  1798404054907998606,
+  87867886
+ ],
+ "../r03_pi/q256/dual_cloud/c4/STATUS.md": [
+  1697,
+  1798404161595885046,
+  87870074
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batch.py": [
+  3818,
+  1798404003416053415,
+  87858225
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_91eodrtr/public.py": [
+  18726,
+  1798403819064249642,
+  87863445
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_91eodrtr/receipt.json": [
+  210,
+  1798403886908177428,
+  87864463
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_91eodrtr/request.json": [
+  174,
+  1798403819064249642,
+  87863446
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_91eodrtr/stages.log": [
+  92,
+  1798403886888177449,
+  87863447
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_a27oprz5/out/digits.json": [
+  469,
+  1798403611000000000,
+  87860119
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_a27oprz5/out/digits.log": [
+  346,
+  1798403611000000000,
+  87860128
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_a27oprz5/out/digits.py": [
+  8139,
+  1798403611000000000,
+  87860135
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_a27oprz5/out/measurements.txt": [
+  931,
+  1798403611000000000,
+  87860137
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_a27oprz5/out/points.json": [
+  451,
+  1798403611000000000,
+  87860139
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_a27oprz5/out/points.log": [
+  120,
+  1798403611000000000,
+  87860142
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_a27oprz5/out/points.py": [
+  7840,
+  1798403611000000000,
+  87860144
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_a27oprz5/out/s03-codetables-records.log": [
+  805,
+  1798403622396458978,
+  87860145
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_a27oprz5/public.py": [
+  17802,
+  1798403518664569391,
+  87858726
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_a27oprz5/receipt.json": [
+  208,
+  1798403622544458820,
+  87860146
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_a27oprz5/request.json": [
+  174,
+  1798403518664569391,
+  87858728
+ ],
+ "../r03_pi/q256/dual_cloud/c4/batches/local_a27oprz5/stages.log": [
+  572,
+  1798403622532458833,
+  87858729
+ ],
+ "../r03_pi/q256/dual_cloud/c4/closeout.py": [
+  2074,
+  1798403603212479397,
+  87859927
+ ],
+ "../r03_pi/q256/dual_cloud/c4/colab_once.py": [
+  2823,
+  1798403939176121793,
+  87865549
+ ],
+ "../r03_pi/q256/dual_cloud/c4/cold.sh": [
+  480,
+  1798403730916343468,
+  87862049
+ ],
+ "../r03_pi/q256/dual_cloud/c4/columns.py": [
+  2596,
+  1798403794840275426,
+  87851261
+ ],
+ "../r03_pi/q256/dual_cloud/c4/direct.py": [
+  3558,
+  1798403271988831956,
+  87853789
+ ],
+ "../r03_pi/q256/dual_cloud/c4/driver.py": [
+  1692,
+  1798403794872275392,
+  87852679
+ ],
+ "../r03_pi/q256/dual_cloud/c4/experiments.md": [
+  1716,
+  1798404161647884991,
+  87870080
+ ],
+ "../r03_pi/q256/dual_cloud/c4/frozen.lock": [
+  15554,
+  1798403585608498135,
+  87859706
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/audit_c4.json": [
+  3644,
+  1798404122835926303,
+  87862169
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/audit.json": [
+  3644,
+  1798404122835926303,
+  87869380
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/build.log": [
+  701,
+  1798404119763929573,
+  87869356
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/c4_control.txt": [
+  348,
+  1798404114667934998,
+  87869277
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/checker.log": [
+  16,
+  1798404122251926924,
+  87869370
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/digits.json": [
+  618,
+  1798404114659935006,
+  87869275
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/lean/.lake/build/ir/Cycle.c": [
+  1301,
+  1798404119699929641,
+  87869348
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/lean/.lake/build/ir/Cycle.c.hash": [
+  16,
+  1798404119743929594,
+  87869351
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/lean/.lake/build/ir/Cycle.setup.json": [
+  125,
+  1798404115039934601,
+  87869301
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/lean/.lake/build/lib/lean/Cycle.ilean": [
+  1383,
+  1798404119699929641,
+  87869347
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/lean/.lake/build/lib/lean/Cycle.ilean.hash": [
+  16,
+  1798404119743929594,
+  87869350
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/lean/.lake/build/lib/lean/Cycle.olean": [
+  778840,
+  1798404119683929658,
+  87869342
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/lean/.lake/build/lib/lean/Cycle.olean.hash": [
+  16,
+  1798404119743929594,
+  87869349
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/lean/.lake/build/lib/lean/Cycle.trace": [
+  2697,
+  1798404119743929594,
+  87869352
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/lean/Cycle.lean": [
+  1842,
+  1798404114671934993,
+  87869281
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/lean/lake-manifest.json": [
+  137,
+  1798404115035934606,
+  87869295
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/lean/lakefile.toml": [
+  71,
+  1798404114671934993,
+  87869280
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/lean/lean-toolchain": [
+  25,
+  1798404114671934993,
+  87869279
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/points.json": [
+  599,
+  1798404114659935006,
+  87869276
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_jjvoygn6/version.log": [
+  106,
+  1798404114907934742,
+  87869289
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_vkc8flk0/audit.json": [
+  2829,
+  1798403734604339542,
+  87862168
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_vkc8flk0/build.log": [
+  1803,
+  1798403734604339542,
+  87862167
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_vkc8flk0/c4_control.txt": [
+  348,
+  1798403731680342654,
+  87862079
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_vkc8flk0/lean/.lake/build/ir/Cycle.setup.json": [
+  125,
+  1798403731852342471,
+  87862091
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_vkc8flk0/lean/Cycle.lean": [
+  1842,
+  1798403731684342650,
+  87862083
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_vkc8flk0/lean/lake-manifest.json": [
+  137,
+  1798403731848342475,
+  87862085
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_vkc8flk0/lean/lakefile.toml": [
+  71,
+  1798403731680342654,
+  87862082
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_vkc8flk0/lean/lean-toolchain": [
+  25,
+  1798403731680342654,
+  87862081
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/cold_vkc8flk0/version.log": [
+  106,
+  1798403731764342565,
+  87862084
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/replay.py": [
+  12244,
+  1798403980964077313,
+  87861781
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lead_audit/sessions.json": [
+  583,
+  1798404113743935981,
+  87860632
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lean/Cycle.lean": [
+  1842,
+  1798403778716292589,
+  87860207
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lean/lakefile.toml": [
+  71,
+  1798403628100452907,
+  87860206
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lean/lean-toolchain": [
+  25,
+  1798403628100452907,
+  87860205
+ ],
+ "../r03_pi/q256/dual_cloud/c4/lists.py": [
+  2980,
+  1798403794840275426,
+  87851672
+ ],
+ "../r03_pi/q256/dual_cloud/c4/phase.py": [
+  4106,
+  1798403207496900602,
+  87852438
+ ],
+ "../r03_pi/q256/dual_cloud/c4/pin.py": [
+  1171,
+  1798403572192512415,
+  87859609
+ ],
+ "../r03_pi/q256/dual_cloud/c4/remote.py": [
+  1262,
+  1798403794864275401,
+  87858507
+ ],
+ "../r03_pi/q256/dual_cloud/c4/runs/cwc53-order4-20118-cpu/after.json": [
+  155,
+  1798404024236031254,
+  87866953
+ ],
+ "../r03_pi/q256/dual_cloud/c4/runs/cwc53-order4-20118-cpu/before.json": [
+  156,
+  1798403969176089860,
+  87865969
+ ],
+ "../r03_pi/q256/dual_cloud/c4/runs/cwc53-order4-20118-cpu/colab.log": [
+  2695,
+  1798404015180040893,
+  87865970
+ ],
+ "../r03_pi/q256/dual_cloud/c4/runs/cwc53-order4-20118-cpu/exit.txt": [
+  2,
+  1798404015936040089,
+  87866771
+ ],
+ "../r03_pi/q256/dual_cloud/c4/runs/cwc53-order4-20118-cpu/public_job.py": [
+  18897,
+  1798403946928113541,
+  87865631
+ ],
+ "../r03_pi/q256/dual_cloud/c4/worker.py": [
+  1807,
+  1798403794840275426,
+  87857051
+ ],
+ "../r03_pi/q256/dual_cloud/closeout.py": [
+  2800,
+  1798402796529337837,
+  87801474
+ ],
+ "../r03_pi/q256/dual_cloud/colab.py": [
+  4976,
+  1798403302548799428,
+  87748635
+ ],
+ "../r03_pi/q256/dual_cloud/cold.sh": [
+  480,
+  1798401185251048355,
+  87805249
+ ],
+ "../r03_pi/q256/dual_cloud/cover.py": [
+  1734,
+  1798400386835897500,
+  87780728
+ ],
+ "../r03_pi/q256/dual_cloud/exact_driver.py": [
+  2685,
+  1798401400222820494,
+  87781194
+ ],
+ "../r03_pi/q256/dual_cloud/experiments.md": [
+  2112,
+  1798403559616525801,
+  87859369
+ ],
+ "../r03_pi/q256/dual_cloud/frames_c2.py": [
+  1860,
+  1798401209867022262,
+  87775123
+ ],
+ "../r03_pi/q256/dual_cloud/frozen.lock": [
+  3063,
+  1798401185971047592,
+  87805303
+ ],
+ "../r03_pi/q256/dual_cloud/inspect_exact.py": [
+  2671,
+  1798400534135740764,
+  87785097
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/audit_dual_cloud.json": [
+  6758,
+  1798403448396644185,
+  87857299
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/bridge.py": [
+  2550,
+  1798402468049687279,
+  87837096
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/audit.json": [
+  6758,
+  1798403448396644185,
+  87857298
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/build.log": [
+  1737,
+  1798403435480657933,
+  87857097
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/checker.log": [
+  15,
+  1798403448060644543,
+  87857296
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/cwc53-dual-1227d/ag16.txt": [
+  336,
+  1798403387500709004,
+  87856182
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/cwc53-dual-1227d/control.txt": [
+  775,
+  1798403387460709046,
+  87856180
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/cwc53-dual-1227d/orbit.json": [
+  45484,
+  1798403387492709012,
+  87856181
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/cwc53-dual-1227e/lift_-1_0.txt": [
+  336,
+  1798403387628708868,
+  87856184
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/cwc53-dual-1227e/lift_-1_1.txt": [
+  336,
+  1798403387636708860,
+  87856185
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/cwc53-dual-1227e/trees.json": [
+  7806,
+  1798403387636708860,
+  87856186
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/lean/.lake/build/ir/Lift.c": [
+  1298,
+  1798403435372658048,
+  87857092
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/lean/.lake/build/ir/Lift.c.hash": [
+  16,
+  1798403435440657976,
+  87857095
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/lean/.lake/build/ir/Lift.setup.json": [
+  123,
+  1798403387864708616,
+  87856199
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/lean/.lake/build/lib/lean/Lift.ilean": [
+  3398,
+  1798403435372658048,
+  87857091
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/lean/.lake/build/lib/lean/Lift.ilean.hash": [
+  16,
+  1798403435436657980,
+  87857094
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/lean/.lake/build/lib/lean/Lift.olean": [
+  2943872,
+  1798403435280658146,
+  87857070
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/lean/.lake/build/lib/lean/Lift.olean.hash": [
+  16,
+  1798403435436657980,
+  87857093
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/lean/.lake/build/lib/lean/Lift.trace": [
+  4021,
+  1798403435440657976,
+  87857096
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/lean/Lift.lean": [
+  7496,
+  1798403387656708838,
+  87856190
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/lean/lake-manifest.json": [
+  136,
+  1798403387864708616,
+  87856193
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/lean/lakefile.toml": [
+  68,
+  1798403387656708838,
+  87856189
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/lean/lean-toolchain": [
+  25,
+  1798403387656708838,
+  87856188
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/local_kseos5uf/lift_-1_0.txt": [
+  336,
+  1798403387368709144,
+  87856175
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/local_kseos5uf/lift_-1_1.txt": [
+  336,
+  1798403387376709136,
+  87856176
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/local_kseos5uf/odd_subsets.json": [
+  14735,
+  1798403387436709072,
+  87856178
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/local_kseos5uf/trees.json": [
+  7806,
+  1798403387376709136,
+  87856177
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/cold_jo2p4ytc/version.log": [
+  106,
+  1798403387760708727,
+  87856191
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/formal.py": [
+  1952,
+  1798402628429516665,
+  87804037
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/order4.py": [
+  4281,
+  1798403339084760538,
+  87855227
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/parity.py": [
+  3991,
+  1798402768081368100,
+  87816536
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/replay.py": [
+  9523,
+  1798403380760716178,
+  87808649
+ ],
+ "../r03_pi/q256/dual_cloud/lead_audit/sessions.json": [
+  659,
+  1798403373668723727,
+  87855945
+ ],
+ "../r03_pi/q256/dual_cloud/lean/Lift.lean": [
+  7496,
+  1798402628429516665,
+  87782819
+ ],
+ "../r03_pi/q256/dual_cloud/lean/lakefile.toml": [
+  68,
+  1798400460623818986,
+  87782818
+ ],
+ "../r03_pi/q256/dual_cloud/lean/lean-toolchain": [
+  25,
+  1798400460615818994,
+  87782817
+ ],
+ "../r03_pi/q256/dual_cloud/orbit.cpp": [
+  4873,
+  1798399954656357871,
+  87764062
+ ],
+ "../r03_pi/q256/dual_cloud/orbit_driver.py": [
+  2149,
+  1798400020172287802,
+  87767578
+ ],
+ "../r03_pi/q256/dual_cloud/pin.py": [
+  850,
+  1798401185251048355,
+  87805250
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227a/after.json": [
+  308,
+  1798399829360491874,
+  87757912
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227a/before.json": [
+  202,
+  1798399693996636646,
+  87751812
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227a/colab.log": [
+  392,
+  1798399783704540703,
+  87751813
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227a/exit.txt": [
+  2,
+  1798399784340540023,
+  87755859
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227a/public_job.py": [
+  10529,
+  1798399635992698680,
+  87748664
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227b/after.json": [
+  317,
+  1798400059276246044,
+  87769229
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227b/before.json": [
+  211,
+  1798399960960351129,
+  87764505
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227b/colab.log": [
+  393,
+  1798400043852262476,
+  87764506
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227b/exit.txt": [
+  2,
+  1798400044768261497,
+  87768660
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227b/public_job.py": [
+  8686,
+  1798399907648408145,
+  87761646
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227c/after.json": [
+  316,
+  1798401088871150513,
+  87802195
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227c/before.json": [
+  210,
+  1798401004179240608,
+  87799623
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227c/colab.log": [
+  393,
+  1798401080723159160,
+  87799624
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227c/exit.txt": [
+  2,
+  1798401081015158849,
+  87802078
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227c/public_job.py": [
+  18371,
+  1798400988371257428,
+  87799165
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227d/after.json": [
+  317,
+  1798401185675047906,
+  87805298
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227d/before.json": [
+  211,
+  1798401127919109124,
+  87803377
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227d/colab.log": [
+  74459,
+  1798401176671057450,
+  87803378
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227d/exit.txt": [
+  2,
+  1798401176987057114,
+  87804962
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227d/public_job.py": [
+  34305,
+  1798401110403127690,
+  87802845
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227d/recheck/ag16.txt": [
+  336,
+  1798401236534993996,
+  87807020
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227d/recheck/control.txt": [
+  775,
+  1798401236662993861,
+  87807022
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227d/recheck/orbit.json": [
+  45484,
+  1798401236518994013,
+  87807018
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227e/after.json": [
+  317,
+  1798401314338911527,
+  87808912
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227e/before.json": [
+  211,
+  1798401227795003260,
+  87806752
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227e/colab.log": [
+  7089,
+  1798401302498924076,
+  87806753
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227e/exit.txt": [
+  2,
+  1798401302866923687,
+  87808638
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227e/public_job.py": [
+  18546,
+  1798401210435021661,
+  87806211
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227e/recheck/lift_-1_0.txt": [
+  336,
+  1798401364922857911,
+  87810234
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227e/recheck/lift_-1_1.txt": [
+  336,
+  1798401364926857906,
+  87810235
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227e/recheck/trees.json": [
+  7806,
+  1798401364930857902,
+  87810236
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227f/after.json": [
+  317,
+  1798401512090701919,
+  87815052
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227f/before.json": [
+  211,
+  1798401425782793402,
+  87812175
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227f/colab.log": [
+  393,
+  1798401501782712845,
+  87812176
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227f/exit.txt": [
+  2,
+  1798401502086712522,
+  87814628
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227f/public_job.py": [
+  19957,
+  1798401410326809784,
+  87811715
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227g/after.json": [
+  316,
+  1798401648042557815,
+  87818346
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227g/before.json": [
+  210,
+  1798401559618651541,
+  87816450
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227g/colab.log": [
+  393,
+  1798401638222568224,
+  87816451
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227g/exit.txt": [
+  2,
+  1798401638398568038,
+  87818176
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227g/public_job.py": [
+  19957,
+  1798401535542677061,
+  87815624
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227h/after.json": [
+  317,
+  1798401806962389367,
+  87821842
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227h/before.json": [
+  211,
+  1798401720190481342,
+  87819864
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227h/colab.log": [
+  393,
+  1798401796810400128,
+  87819865
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227h/exit.txt": [
+  2,
+  1798401797150399767,
+  87821672
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227h/public_job.py": [
+  19957,
+  1798401702706499874,
+  87819425
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227i/after.json": [
+  317,
+  1798401939054249355,
+  87824266
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227i/before.json": [
+  211,
+  1798401852206341411,
+  87822753
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227i/colab.log": [
+  393,
+  1798401929386259603,
+  87822754
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227i/exit.txt": [
+  2,
+  1798401929650259323,
+  87824155
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227i/public_job.py": [
+  19957,
+  1798401832366362440,
+  87822332
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227j/after.json": [
+  309,
+  1798402082490097319,
+  87827662
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227j/before.json": [
+  203,
+  1798401994842190222,
+  87825566
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227j/colab.log": [
+  412,
+  1798402073262107101,
+  87825567
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227j/exit.txt": [
+  2,
+  1798402073454106897,
+  87827367
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227j/public_job.py": [
+  19957,
+  1798401975030211222,
+  87825052
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227k/after.json": [
+  317,
+  1798402370829790703,
+  87834622
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227k/before.json": [
+  211,
+  1798402283405883707,
+  87832421
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227k/colab.log": [
+  393,
+  1798402359433802827,
+  87832422
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227k/exit.txt": [
+  2,
+  1798402359913802316,
+  87834368
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227k/public_job.py": [
+  19957,
+  1798402263781904583,
+  87831952
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227l/after.json": [
+  310,
+  1798402529617621782,
+  87838843
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227l/before.json": [
+  204,
+  1798402445105711687,
+  87836603
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227l/colab.log": [
+  394,
+  1798402521913629978,
+  87836604
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227l/exit.txt": [
+  2,
+  1798402522181629693,
+  87838681
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227l/public_job.py": [
+  19957,
+  1798402425609732428,
+  87836141
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227m/after.json": [
+  309,
+  1798402685053456427,
+  87842335
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227m/before.json": [
+  203,
+  1798402599865547051,
+  87840340
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227m/colab.log": [
+  394,
+  1798402675861466205,
+  87840341
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227m/exit.txt": [
+  2,
+  1798402676209465835,
+  87842098
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227m/public_job.py": [
+  19957,
+  1798402543837606655,
+  87839219
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227n/after.json": [
+  308,
+  1798402786205348820,
+  87843969
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227n/before.json": [
+  202,
+  1798402773561362270,
+  87843791
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227n/colab.log": [
+  290,
+  1798402778037357509,
+  87843792
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227n/exit.txt": [
+  2,
+  1798402778345357181,
+  87843868
+ ],
+ "../r03_pi/q256/dual_cloud/runs/cwc53-dual-1227n/public_job.py": [
+  24765,
+  1798402757125379755,
+  87843489
+ ],
+ "../r03_pi/q256/dual_cloud/short.cu": [
+  1891,
+  1798402726381412462,
+  87843065
+ ],
+ "../r03_pi/q256/dual_cloud/short.py": [
+  2756,
+  1798402748197389253,
+  87843348
+ ],
+ "../r03_pi/q256/dual_cloud/six/PLAN.md": [
+  366,
+  1798402078978101042,
+  87827559
+ ],
+ "../r03_pi/q256/dual_cloud/six/REDUCTION.md": [
+  3485,
+  1798402115778062032,
+  87828663
+ ],
+ "../r03_pi/q256/dual_cloud/stage.py": [
+  5629,
+  1798402785809349241,
+  87744043
+ ],
+ "../r03_pi/q256/dual_cloud/verify.py": [
+  4818,
+  1798400135032165436,
+  87772435
+ ],
+ "../r03_pi/q256/experiments.md": [
+  975,
+  1798399668480663934,
+  87750101
+ ],
+ "../r03_pi/q256/freeze.py": [
+  806,
+  1798399175385191297,
+  87733623
+ ],
+ "../r03_pi/q256/frontier.json": [
+  1326,
+  1798399175381191301,
+  87733620
+ ],
+ "../r03_pi/q256/image5.py": [
+  1995,
+  1798399257853103098,
+  87735252
+ ],
+ "../r03_pi/q256/lead_audit/audit_q256.json": [
+  1604,
+  1798399502356841603,
+  87741660
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/audit.json": [
+  1604,
+  1798399502356841603,
+  87741659
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/build.log": [
+  761,
+  1798399500052844067,
+  87741495
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/checker.log": [
+  18,
+  1798399502028841954,
+  87741631
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/kernel.json": [
+  481,
+  1798399497432846869,
+  87741245
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/lean/.lake/build/ir/Witness.c": [
+  32743,
+  1798399499884844246,
+  87741473
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/lean/.lake/build/ir/Witness.c.hash": [
+  16,
+  1798399499936844191,
+  87741480
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/lean/.lake/build/ir/Witness.setup.json": [
+  126,
+  1798399497756846522,
+  87741315
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/lean/.lake/build/lib/lean/Witness.ilean": [
+  5615,
+  1798399499884844246,
+  87741472
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/lean/.lake/build/lib/lean/Witness.ilean.hash": [
+  16,
+  1798399499932844195,
+  87741479
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/lean/.lake/build/lib/lean/Witness.olean": [
+  361088,
+  1798399499848844285,
+  87741465
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/lean/.lake/build/lib/lean/Witness.olean.hash": [
+  16,
+  1798399499932844195,
+  87741478
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/lean/.lake/build/lib/lean/Witness.trace": [
+  2706,
+  1798399499936844191,
+  87741481
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/lean/Witness.lean": [
+  3275,
+  1798399497456846843,
+  87741247
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/lean/lake-manifest.json": [
+  136,
+  1798399497752846527,
+  87741308
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/lean/lakefile.toml": [
+  74,
+  1798399497456846843,
+  87741248
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/lean/lean-toolchain": [
+  25,
+  1798399497456846843,
+  87741249
+ ],
+ "../r03_pi/q256/lead_audit/cold_3c5xguq2/witness.json": [
+  3859,
+  1798399497324846984,
+  87741240
+ ],
+ "../r03_pi/q256/lead_audit/kernel3.py": [
+  2690,
+  1798399257853103098,
+  87735251
+ ],
+ "../r03_pi/q256/lead_audit/replay.py": [
+  7456,
+  1798399481748863643,
+  87740313
+ ],
+ "../r03_pi/q256/lean/Witness.lean": [
+  3275,
+  1798399399292951829,
+  87736245
+ ],
+ "../r03_pi/q256/lean/lakefile.toml": [
+  74,
+  1798399175417191263,
+  87733627
+ ],
+ "../r03_pi/q256/lean/lean-toolchain": [
+  25,
+  1798399175385191297,
+  87733624
+ ],
+ "../r03_pi/q256/parent.lock": [
+  9259,
+  1798399176589190009,
+  87733678
+ ],
+ "../r03_pi/q256/witness.json": [
+  3859,
+  1798399425964923304,
+  87737821
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3a/public_job.py": [
+  10406,
+  1798397007331496899,
+  87648262
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3b/after.json": [
+  305,
+  1798397190975301042,
+  87657650
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3b/before.json": [
+  202,
+  1798397174347318775,
+  87656440
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3b/colab.log": [
+  289,
+  1798397179763312999,
+  87656441
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3b/exit.txt": [
+  2,
+  1798397179995312752,
+  87656935
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3b/public_job.py": [
+  10406,
+  1798397149343345442,
+  87654753
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3c/after.json": [
+  304,
+  1798397275843210530,
+  87665777
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3c/before.json": [
+  201,
+  1798397253667234181,
+  87664407
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3c/colab.log": [
+  289,
+  1798397263615223571,
+  87664408
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3c/exit.txt": [
+  2,
+  1798397264551222572,
+  87665356
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3c/public_job.py": [
+  10406,
+  1798397217555272693,
+  87659221
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3d/after.json": [
+  307,
+  1798397426931049394,
+  87672626
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3d/before.json": [
+  204,
+  1798397310679173377,
+  87666981
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3d/colab.log": [
+  393,
+  1798397417635059308,
+  87666982
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3d/exit.txt": [
+  2,
+  1798397417907059018,
+  87672139
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3d/public_job.py": [
+  10406,
+  1798397291747193568,
+  87666404
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3e/after.json": [
+  305,
+  1798397589894875593,
+  87680323
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3e/before.json": [
+  202,
+  1798397498050973544,
+  87675896
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3e/colab.log": [
+  391,
+  1798397575430891018,
+  87675898
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3e/exit.txt": [
+  2,
+  1798397575890890528,
+  87679810
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3e/public_job.py": [
+  10406,
+  1798397476562996461,
+  87675220
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3f/after.json": [
+  307,
+  1798397756566697837,
+  87686835
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3f/before.json": [
+  204,
+  1798397622318841012,
+  87681640
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3f/colab.log": [
+  309,
+  1798397745246709909,
+  87681641
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3f/exit.txt": [
+  2,
+  1798397745566709568,
+  87686447
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3f/public_job.py": [
+  10406,
+  1798397598438866480,
+  87680739
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3g/after.json": [
+  305,
+  1798397889034556559,
+  87692078
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3g/before.json": [
+  202,
+  1798397802286649076,
+  87688615
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3g/colab.log": [
+  411,
+  1798397879766566443,
+  87688616
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3g/exit.txt": [
+  2,
+  1798397880014566179,
+  87691541
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3g/public_job.py": [
+  8690,
+  1798397777010676033,
+  87687559
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3h/after.json": [
+  305,
+  1798398047222388339,
+  87698427
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3h/before.json": [
+  202,
+  1798397953362487953,
+  87694650
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3h/colab.log": [
+  391,
+  1798398034574401740,
+  87694651
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3h/exit.txt": [
+  2,
+  1798398034914401380,
+  87697863
+ ],
+ "../r03_pi/runs/cwc53-dec27-r3h/public_job.py": [
+  10533,
+  1798397921158522299,
+  87693445
+ ],
+ "../r03_pi/swap.cu": [
+  5353,
+  1798396915883594339,
+  87644951
+ ]
+}
